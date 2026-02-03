@@ -1,0 +1,43 @@
+# Visual Studio / .NET
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.ide
+
+# Build directories
+bin/
+obj/
+**/bin/
+**/obj/
+
+# Visual Studio Code
+.vscode/
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+
+# Files built by Visual Studio
+*.dll
+*.exe
+*.pdb
+
+# Rider / JetBrains
+*.sln.iml
+
+# Others
+TestResults/
+*.log
+*.db
+*.db-shm
+*.db-wal
+
+# Publish output
+publish/
